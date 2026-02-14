@@ -113,3 +113,24 @@ Download PGAdmin - https://www.pgadmin.org/download/
 > pip install sqlalchemy psycopg2
 
 Dependency Injection - a design pattern that allows us to manage dependencies in a more flexible and modular way.
+
+# Run Tests - pytest framework
+
+math_utils.py
+- tests/test_math_utils.py
+
+(venv) PS C:\Users\piyus\OneDrive\Desktop\Piyush\ai-llm\fastapi-fullstack-web-app-python-01> pytest tests\test_math_utils.py -v
+======================================================================================= test session starts =================
+platform win32 -- Python 3.10.0, pytest-9.0.2, pluggy-1.6.0 -- C:\Users\piyus\AppData\Local\Programs\Python\Python310\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\piyus\OneDrive\Desktop\Piyush\ai-llm
+configfile: pyproject.toml
+plugins: anyio-4.10.0, langsmith-0.4.13
+collected 4 items                                                                                                                                                                                    
+
+tests\test_math_utils.py::test_add            PASSED  [25%] 
+tests\test_math_utils.py::test_subtract       PASSED  [50%] 
+tests\test_math_utils.py::test_divide         PASSED  [75%] 
+tests\test_math_utils.py::test_divide_by_zero PASSED  [100%] 
+
+======================================================================================== 4 passed in 0.07s =================
